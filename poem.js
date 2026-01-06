@@ -34,6 +34,11 @@ const poem = `
     The cloud is down? Oh, what fresh hell!
     "Just restart it," we know too well.
 
+    A meeting starts to "sync our goals,"
+    It drains the spark from weary souls.
+    "The docs are sparse," the lead laments,
+    While we write comments—none make sense.
+
     And though we grumble, curse, and sigh,
     We live to build, to ship, to try.
     For deep inside, beneath the mess,
